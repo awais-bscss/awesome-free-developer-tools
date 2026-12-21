@@ -6,6 +6,7 @@ A curated list of free, browser-based developer tools. No signup or ads required
 - [WebToolsHub](https://www.webtoolshub.online): 50+ free tools including a JSON formatter, JWT decoder, regex tester, and image compressor. No signup or ads.
 - [CyberChef](https://gchq.github.io/CyberChef): Encryption, encoding, and data transformation
 - [GoBuildCalc](https://gobuildcalc.com): 26 free home-improvement calculators
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com): 60 free browser-private clinical calculators, 52 health quizzes, 5 installable AI agent skills, and a zero-auth Remote MCP and OpenAPI 3.1 API. No signup or ads.
 
 ## JSON Tools
 - [JSONLint](https://jsonlint.com): JSON validator and formatter
