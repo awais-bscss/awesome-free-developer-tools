@@ -28,6 +28,7 @@ A curated list of free, browser-based developer tools. No signup or ads required
 - [TinyPNG](https://tinypng.com): PNG and JPG compression
 - [Remove.bg](https://remove.bg): Background remover
 - [FileOnTap](https://fileontap.com/): Browser-based file converter for images and PDFs. No signup required, and files remain on your device.
+- [SpokesX SRT & WebVTT Transcript Converter](https://www.spokesx.com/tools/video-transcript-srt-vtt-converter): Browser-based SRT and WebVTT subtitle converter, timestamp offset shifter, and HTML5 video transcript extractor. No signup or ads, and files remain on your device.
 
 ## Productivity Tools
 - [Crontab.guru](https://crontab.guru): Cron expression editor
