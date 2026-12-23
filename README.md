@@ -28,6 +28,7 @@ A curated list of free, browser-based developer tools. No signup or ads required
 - [TinyPNG](https://tinypng.com): PNG and JPG compression
 - [Remove.bg](https://remove.bg): Background remover
 - [FileOnTap](https://fileontap.com/): Browser-based file converter for images and PDFs. No signup required, and files remain on your device.
+- [PixelArtHive](https://pixelarthive.com/): Convert images to pixel art and upscale pixel-art sprites in the browser; image processing runs locally.
 
 ## Productivity Tools
 - [Crontab.guru](https://crontab.guru): Cron expression editor
