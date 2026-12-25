@@ -28,6 +28,7 @@ A curated list of free, browser-based developer tools. No signup or ads required
 - [TinyPNG](https://tinypng.com): PNG and JPG compression
 - [Remove.bg](https://remove.bg): Background remover
 - [FileOnTap](https://fileontap.com/): Browser-based file converter for images and PDFs. No signup required, and files remain on your device.
+- [IAP Screenshot Check](https://iapscreenshot.com/): Browser-based checker for App Store Connect In-App Purchase review screenshot dimensions, format, and alpha channel. No signup or file upload required.
 
 ## Productivity Tools
 - [Crontab.guru](https://crontab.guru): Cron expression editor
