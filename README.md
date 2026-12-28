@@ -18,6 +18,7 @@ A curated list of free, browser-based developer tools. No signup or ads required
 - [JWT.io](https://jwt.io): JWT decoder and verifier
 - [PasswordsGenerator.net](https://passwordsgenerator.net): Secure password generator
 - [NoctHost SSH hardening config generator](https://nocthost.com/tools/sshd-config-generator): Builds OpenSSH server configs in the browser with key-only login and root-login controls.
+- [Neckrez SSH hardening generator](https://neckrez.tech/tools/sshd-config-generator): Builds a ready sshd_config drop-in or full file in the browser, with key-only login, root rules and AllowUsers.
 
 ## CSS Tools
 - [CSS Gradient](https://cssgradient.io): Gradient generator
